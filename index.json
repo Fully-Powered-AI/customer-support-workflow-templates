@@ -76,6 +76,14 @@
       "directory": "https://fullypowered.ai/workflows/known-issues-list-update/"
     },
     {
+      "id": "pet-booking-records-check",
+      "name": "Pet booking records check",
+      "version": "0.1.0",
+      "summary": "The day before, the front desk gets the next day's appointments and stays from the practice or pet-care booking system, each pet checked against the business's own required-records list: expiry dates as recorded, signed forms, deposits. Each gap gets a request to the owner, sent only once the front desk approves.",
+      "path": "pet-booking-records-check/",
+      "directory": "https://fullypowered.ai/workflows/pet-booking-records-check/"
+    },
+    {
       "id": "product-recall-customer-contact-plan",
       "name": "Product recall customer contact plan",
       "version": "0.1.0",

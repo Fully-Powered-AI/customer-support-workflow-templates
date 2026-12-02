@@ -1,0 +1,46 @@
+{
+  "id": "pet-booking-records-check",
+  "name": "Pet booking records check",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "The day before, the front desk gets the next day's appointments and stays from the practice or pet-care booking system, each pet checked against the business's own required-records list: expiry dates as recorded, signed forms, deposits. Each gap gets a request to the owner, sent only once the front desk approves.",
+  "directory": "https://fullypowered.ai/workflows/pet-booking-records-check/",
+  "primary_function": "functions/customer-support-and-service",
+  "functions": [
+    "functions/customer-support-and-service",
+    "functions/operations-and-process-improvement"
+  ],
+  "industries": [
+    "industries/local-and-consumer-services",
+    "industries/healthcare"
+  ],
+  "situations": [
+    "situations/established-businesses",
+    "situations/growth-and-scaling"
+  ],
+  "related": [
+    "appointment-confirmation-and-no-show-follow-up",
+    "incoming-referral-completeness-check",
+    "client-document-request-tracker"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-12-01",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-12-01",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own account of the front-desk work of veterinary practices and pet-care businesses, and its own rules for prepared work: fixed exports that stop on a mismatch, records compared as recorded with the business's own list, and nothing judged about an animal's health, sent or changed."
+    }
+  ]
+}
